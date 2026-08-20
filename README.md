@@ -9,5 +9,5 @@ Industrial Engineering student @ KU Leuven (Ghent).
 ## https://flodlol.dev
 📫 Contact: <br>
 `jonas.meuleman@icloud.com` <br>
-`jonas@study-track.app` <br>
+`jonas@study-track.app` <br><br>
 💬 Discord: `@.flod` / `@jonasjonsas`
